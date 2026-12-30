@@ -30,7 +30,7 @@
     "@vitest/browser": "^3.2.7",
     "playwright": "^1.63.0",
     "typescript": "^5",
-    "vite": "^7",
+    "vite": "^7.3.8",
     "vitest": "^3",
     "wrangler": "^4"
   }
